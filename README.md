@@ -14,7 +14,7 @@ The focus is not just on automation but on critical interpretation—how to eval
 - Extract entities, key phrases, and sentiment from uploaded documents.  
 - Import AI outputs into **Excel Copilot** and **Power BI** for exploration and visualization.  
 - Evaluate ethical and interpretive implications of AI-assisted analysis.  
-- Reflect on your findings in `/deliverables/REFLECTION.md`.  
+- Reflect on your findings in [`/deliverables/REFLECTION.md`](deliverables/REFLECTION.md).  
 
 ## Tools You’ll Use
 - **Azure AI Language Studio** – for entity extraction, key-phrase detection, and sentiment analysis.  
@@ -84,10 +84,10 @@ The focus is not just on automation but on critical interpretation—how to eval
 - **Unexpected sentiment scores?** Review model explanations in Azure AI Studio for context.  
 
 ## Deliverable Checklist
-- [x] Analyzed text in Azure AI Language Studio.  
-- [x] Exported data to Excel Copilot for review.  
-- [x] Created Power BI visualizations.  
-- [x] Reflected on findings and AI-human comparison in `/deliverables/REFLECTION.md`.  
+- [ ] Analyzed text in Azure AI Language Studio.  
+- [ ] Exported data to Excel Copilot for review.  
+- [ ] Created Power BI visualizations.  
+- [ ] Reflected on findings and AI-human comparison in `/deliverables/REFLECTION.md`.  
 
 © 2025 Ethan Watrall. Licensed under the MIT License.  
 Part of the *Applied AI Literacy in the Humanities & Social Sciences — Institutional Pilot* series.
