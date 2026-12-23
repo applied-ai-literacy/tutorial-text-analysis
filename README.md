@@ -5,6 +5,8 @@
 
 *Accessibility verified: screen-reader friendly, plain-language compliant*
 
+Built as part of the [Applied AI Innovation and Research Enablement (AIRE) program](https://github.com/aire-program).
+
 Understanding the language used in reports, interviews, or policy documents can reveal patterns that shape decisions and narratives. Artificial intelligence now makes large-scale text analysis possible without coding experience.  
 This tutorial introduces the **Azure AI Language Service**, a Microsoft-first tool for extracting entities, key phrases, and sentiment from qualitative data. You’ll practice combining these results with Excel Copilot and Power BI to interpret, visualize, and validate insights responsibly.  
 The focus is not just on automation but on critical interpretation—how to evaluate when the AI’s reading aligns or diverges from your own.
@@ -89,5 +91,4 @@ The focus is not just on automation but on critical interpretation—how to eval
 - [ ] Created Power BI visualizations.  
 - [ ] Reflected on findings and AI-human comparison in `/deliverables/REFLECTION.md`.  
 
-© 2025 Ethan Watrall. Licensed under the MIT License.  
-Part of the *Applied AI Literacy in the Humanities & Social Sciences — Institutional Pilot* series.
+© 2025 Ethan Watrall. Licensed under the MIT License.
