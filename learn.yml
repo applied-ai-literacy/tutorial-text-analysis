@@ -1,0 +1,21 @@
+# How this appears on Learn, the Wunderkammer Labs learning library. Change it here, not in Learn.
+title: Text Analysis with Azure Language
+description: Find key phrases, names and sentiment in reports, interviews or policy documents without writing
+  code. Then compare the AI’s reading with your own to see where they agree and where they differ.
+topics:
+  - ai-ml
+  - data-workflows
+tools:
+  - Microsoft Foundry
+  - Excel
+  - Power BI
+difficulty: Intermediate
+duration: About 90 minutes
+needs: A work or school Microsoft account with Power BI, an Azure subscription, and a short set of texts to analyze.
+license:
+  name: MIT
+  path: LICENSE
+attachments:
+  - path: deliverables/REFLECTION.md
+    page: README.md
+    label: Reflection template
